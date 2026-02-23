@@ -1,0 +1,6 @@
+model:
+name: BackboneHead
+params:
+backbone: ViT
+head: ClsHead
+head_kwargs: { num_classes: 1000, in_dim: 192 }

@@ -1,0 +1,6 @@
+model:
+name: BackboneHead
+params:
+backbone: ResNeXt
+head: ClsHead
+head_kwargs: { num_classes: 1000, in_dim: 2048 }
